@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">Auth Dashboard</div>
+      <% if (user) { %>
+        <form action="/logout" method="post" class="logout-form">
+          <button type="submit" class="button secondary">Logout</button>
+        </form>
+      <% } %>
+    </header>
+
+    <main class="content">
+      <%- body %>
+    </main>
+
+    <footer class="footer">
+      <span>Built with Node.js, Express, SQLite.</span>
+    </footer>
+  </div>
+</body>
+</html>

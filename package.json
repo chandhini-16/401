@@ -1,0 +1,17 @@
+{
+  "name": "auth-dashboard-app",
+  "version": "1.0.0",
+  "description": "Node.js app with login, signup, dashboard, password hashing, and SQLite integration.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "ejs": "^3.1.10",
+    "express": "^4.18.2",
+    "express-ejs-layouts": "^2.5.1",
+    "express-session": "^1.17.3",
+    "sqlite3": "^5.1.6"
+  }
+}

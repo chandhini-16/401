@@ -1,0 +1,25 @@
+<% title = 'Sign Up' %>
+<div class="card auth-card">
+  <h1>Create account</h1>
+  <% if (error) { %>
+    <div class="alert"><%= error %></div>
+  <% } %>
+  <form action="/signup" method="post" class="auth-form">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" value="<%= form.name || '' %>" required />
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" value="<%= form.email || '' %>" required />
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" required />
+
+    <label for="confirmPassword">Confirm Password</label>
+    <input type="password" id="confirmPassword" name="confirmPassword" required />
+
+    <button type="submit" class="button">Sign Up</button>
+  </form>
+  <p class="center-text">
+    Already have an account? <a href="/signin">Sign in</a>
+  </p>
+</div>
